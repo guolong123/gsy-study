@@ -38,6 +38,8 @@ public class Voice {
     /** 当前服务商给的可选音色；为空时用内置列表 */
     private static String[][] fromProvider() {
         try {
+            // MiniMax 的 provider 音色列表是英文音色，语文要用内置的中文音色
+            if (isZh() && Providers.MINIMAX.equals(Providers.currentId())) return null;
             String[][] v = Providers.current().voices();
             return v.length == 0 ? null : v;
         } catch (Exception e) {
@@ -71,12 +73,27 @@ public class Voice {
         return Providers.hasVoice();
     }
 
+    /** 音色键按服务商分开存：百炼的音色 id 切回 MiniMax 后无效 */
+    private static String voiceKey() {
+        return Keys.voice() + "_" + Providers.currentId();
+    }
+
     public static String current(Context c) {
-        return Pref.get(Keys.voice(), isZh() ? ZH[0] : EN[0]);
+        String id = Pref.get(voiceKey(), "");
+        // 兼容旧版本：之前只有一把 Keys.voice()
+        if (id == null || id.trim().isEmpty()) {
+            id = Pref.get(Keys.voice(), "");
+        }
+        String[] all = list();
+        // 存的音色不属于当前服务商（比如从百炼切回 MiniMax）→ 用默认音色
+        for (String v : all) {
+            if (v.equals(id)) return id;
+        }
+        return all.length > 0 ? all[0] : (isZh() ? ZH[0] : EN[0]);
     }
 
     public static void set(Context c, String id) {
-        Pref.set(Keys.voice(), id);
+        Pref.set(voiceKey(), id);
     }
 
     public static int index(Context c) {
