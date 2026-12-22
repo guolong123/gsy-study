@@ -1,0 +1,148 @@
+{
+ "books": [
+  {
+   "id": "sh-1a",
+   "slug": "sh1a",
+   "title": "牛津上海版小学英语一年级上册",
+   "label": "一年级上册",
+   "units": 12,
+   "words": 50
+  },
+  {
+   "id": "sh-1b",
+   "slug": "sh1b",
+   "title": "牛津上海版小学英语一年级下册",
+   "label": "一年级下册",
+   "units": 12,
+   "words": 47
+  },
+  {
+   "id": "sh-2a",
+   "slug": "sh2a",
+   "title": "牛津上海版小学英语二年级上册",
+   "label": "二年级上册",
+   "units": 12,
+   "words": 41
+  },
+  {
+   "id": "sh-2b",
+   "slug": "sh2b",
+   "title": "牛津上海版小学英语二年级下册",
+   "label": "二年级下册",
+   "units": 12,
+   "words": 55
+  },
+  {
+   "id": "sh-3a",
+   "slug": "sh3a",
+   "title": "牛津上海版小学英语三年级上册",
+   "label": "三年级上册",
+   "units": 12,
+   "words": 81
+  },
+  {
+   "id": "sh-3b",
+   "slug": "sh3b",
+   "title": "牛津上海版小学英语三年级下册",
+   "label": "三年级下册",
+   "units": 11,
+   "words": 67
+  },
+  {
+   "id": "sh-4a",
+   "slug": "sh4a",
+   "title": "牛津上海版小学英语四年级上册",
+   "label": "四年级上册",
+   "units": 12,
+   "words": 121
+  },
+  {
+   "id": "sh-4b",
+   "slug": "sh4b",
+   "title": "牛津上海版小学英语四年级下册",
+   "label": "四年级下册",
+   "units": 12,
+   "words": 98
+  },
+  {
+   "id": "sh-5a",
+   "slug": "sh5a",
+   "title": "牛津上海版小学英语五年级上册",
+   "label": "五年级上册",
+   "units": 12,
+   "words": 94
+  },
+  {
+   "id": "sh-5b",
+   "slug": "sh5b",
+   "title": "牛津上海版小学英语五年级下册",
+   "label": "五年级下册",
+   "units": 12,
+   "words": 114
+  },
+  {
+   "id": "sh-6a",
+   "slug": "sh6a",
+   "title": "牛津上海版小学英语六年级上册",
+   "label": "六年级上册",
+   "units": 10,
+   "words": 181
+  },
+  {
+   "id": "sh-6b",
+   "slug": "sh6b",
+   "title": "牛津上海版小学英语六年级下册",
+   "label": "六年级下册",
+   "units": 10,
+   "words": 231
+  },
+  {
+   "id": "sh-7a",
+   "slug": "sh7a",
+   "title": "牛津上海版初中英语七年级上册",
+   "label": "七年级上册",
+   "units": 10,
+   "words": 208
+  },
+  {
+   "id": "sh-7b",
+   "slug": "sh7b",
+   "title": "牛津上海版初中英语七年级下册",
+   "label": "七年级下册",
+   "units": 10,
+   "words": 214
+  },
+  {
+   "id": "sh-8a",
+   "slug": "sh8a",
+   "title": "牛津上海版初中英语八年级上册",
+   "label": "八年级上册",
+   "units": 7,
+   "words": 240
+  },
+  {
+   "id": "sh-8b",
+   "slug": "sh8b",
+   "title": "牛津上海版初中英语八年级下册",
+   "label": "八年级下册",
+   "units": 7,
+   "words": 242
+  },
+  {
+   "id": "sh-9a",
+   "slug": "sh9a",
+   "title": "牛津上海版初中英语九年级上册",
+   "label": "九年级上册",
+   "units": 7,
+   "words": 218
+  },
+  {
+   "id": "sh-9b",
+   "slug": "sh9b",
+   "title": "牛津上海版初中英语九年级下册",
+   "label": "九年级下册",
+   "units": 5,
+   "words": 168
+  }
+ ]
+}

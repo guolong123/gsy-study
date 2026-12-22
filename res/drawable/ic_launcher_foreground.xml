@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 打开的书：左右两页 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,40 C48,36 40,34.5 32,35 L32,72 C40,71.5 48,73 54,76.5 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.82"
+        android:pathData="M54,40 C60,36 68,34.5 76,35 L76,72 C68,71.5 60,73 54,76.5 Z" />
+    <!-- 书页上的文字线 -->
+    <path
+        android:fillColor="#FF7B61FF"
+        android:fillAlpha="0.55"
+        android:pathData="M38,44 h10 v3 h-10 z M38,51 h10 v3 h-10 z M38,58 h10 v3 h-10 z M60,44 h10 v3 h-10 z M60,51 h10 v3 h-10 z M60,58 h7 v3 h-7 z" />
+    <!-- 右上角的小星光 -->
+    <path
+        android:fillColor="#FFFFD166"
+        android:pathData="M78,26 l1.8,4.2 4.2,1.8 -4.2,1.8 -1.8,4.2 -1.8,-4.2 -4.2,-1.8 4.2,-1.8 z" />
+    <path
+        android:fillColor="#FFFFD166"
+        android:fillAlpha="0.75"
+        android:pathData="M31,26 l1.2,2.8 2.8,1.2 -2.8,1.2 -1.2,2.8 -1.2,-2.8 -2.8,-1.2 2.8,-1.2 z" />
+</vector>

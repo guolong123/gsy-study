@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#5B7CFA</color>
+    <color name="bg">#FFF4F6FB</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="main">#FF16203A</color>
+    <color name="accent">#FF4C6FFF</color>
+    <color name="danger">#FFF4553D</color>
+    <color name="sub">#FF6B7688</color>
+    <color name="status">#FF5B7CFA</color>
+</resources>

@@ -1,0 +1,21 @@
+{
+  "date": "示例",
+  "unit": 2,
+  "unitTitle": "How do we make friends?",
+  "title": "A Good Day at the Park",
+  "text": "Sam is new in our class. On Saturday morning, he comes to the park with us. We play a game under the big tree. It is a running game, and everyone laughs a lot.\n\nThen Lily says, \"Let's take a photo!\" We stand together and smile at the camera. After that, we row a boat on the lake. Sam rows very well. He tells a story about a little bird. The story is funny, and we all listen.\n\nIn the afternoon, the sun is warm. Sam says, \"Thank you. I am happy here.\" We are happy too. A new friend is a good start. We want to see him again next Saturday.",
+  "image": "",
+  "newWords": [
+    {"w": "play a game", "zh": "玩游戏"},
+    {"w": "take a photo", "zh": "拍照"},
+    {"w": "row a boat", "zh": "划船"},
+    {"w": "tell a story", "zh": "讲故事"},
+    {"w": "laugh", "zh": "笑"},
+    {"w": "camera", "zh": "相机"}
+  ],
+  "questions": [
+    {"q": "Where do Sam and his classmates meet?", "options": ["At school", "In the park", "At home", "On the lake"], "answer": "B"},
+    {"q": "What does Sam do very well?", "options": ["He runs fast", "He takes photos", "He rows a boat", "He sings a song"], "answer": "C"},
+    {"q": "How does Sam feel at the end of the day?", "options": ["Sad", "Tired and angry", "Happy", "Afraid"], "answer": "C"}
+  ]
+}

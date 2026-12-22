@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">学一学</string>
+    <string name="subject_english">英语</string>
+    <string name="subject_math">数学</string>
+    <string name="subject_chinese">语文</string>
+</resources>
