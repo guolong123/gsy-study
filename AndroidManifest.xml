@@ -146,6 +146,12 @@
             android:screenOrientation="fullUser" />
 
         <activity
+            android:name=".PointsActivity"
+            android:exported="false"
+            android:screenOrientation="fullUser"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
             android:name=".SettingsActivity"
             android:exported="false"
             android:screenOrientation="fullUser" />

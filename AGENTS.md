@@ -524,6 +524,17 @@ MathStore.delete(ctx, id);
 **图形转图片**用 `MathStore.renderFigure()`：构造一个离屏 `FigureView`，
 measure → layout → draw 到 Bitmap。必须在主线程调用。
 
+## 积分
+
+`Points.java` 全局积分（不分科目），存 `filesDir/points.json`：
+
+- `add(subject, kind, points, label)` 获得（同日同 kind 幂等）
+- `spend(item, points)` 消费，积分不足返回 -1
+- `records(c)` 全部记录（最新在前）；记录带 `points`，负数是消费
+- `todayPoints` 只算获得，`todaySpent` 只算消费，`streak` 只认获得
+
+入口：首页顶栏「积分」、设置页「我的积分」卡片、我的工具「积分记录」→ `PointsActivity`。
+
 ## 打印（全局接口）
 
 `Print.java` 是全局打印接口，任何页面都能调：

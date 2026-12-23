@@ -17,6 +17,8 @@ import android.widget.TextView;
  */
 public class SubjectPickerActivity extends Activity {
 
+    TextView pointsChip;
+
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
@@ -41,6 +43,21 @@ public class SubjectPickerActivity extends Activity {
         Ui.margin(sub, 0, 4, 0, 0, this);
         top.addView(col, new LinearLayout.LayoutParams(0,
                 LinearLayout.LayoutParams.WRAP_CONTENT, 1));
+
+        pointsChip = Ui.text(this, "积分 " + Points.total(this), 12.5f, 0xFFFFFFFF);
+        pointsChip.setBackground(Ui.ripple(Ui.bg(0x33FFFFFF, 20, this), 0x33FFFFFF, this));
+        pointsChip.setPadding(Ui.dp(this, 12), Ui.dp(this, 7), Ui.dp(this, 12), Ui.dp(this, 7));
+        pointsChip.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(new Intent(SubjectPickerActivity.this, PointsActivity.class));
+            }
+        });
+        LinearLayout.LayoutParams pclp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT);
+        pclp.rightMargin = Ui.dp(this, 8);
+        top.addView(pointsChip, pclp);
 
         TextView gear = Ui.text(this, "设置", 12.5f, 0xFFFFFFFF);
         gear.setBackground(Ui.ripple(Ui.bg(0x33FFFFFF, 20, this), 0x33FFFFFF, this));
@@ -81,6 +98,12 @@ public class SubjectPickerActivity extends Activity {
                 LinearLayout.LayoutParams.MATCH_PARENT, 0, 1));
 
         setContentView(root);
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (pointsChip != null) pointsChip.setText("积分 " + Points.total(this));
     }
 
     private View subjectCard(Subject s) {

@@ -104,6 +104,15 @@ public class SubjectSettingsPage extends LinearLayout {
         if (st == 0) {
             ptsFoot.addView(Ui.chip(act, "还没开始打卡", 0xFFF1F3F8, Ui.INK_FAINT));
         }
+        TextView detail = Ui.text(act, "明细 ›", 12, Ui.PRIMARY);
+        Ui.margin(detail, 8, 0, 0, 0, act);
+        ptsFoot.addView(detail);
+        pts.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                act.startActivity(new android.content.Intent(act, PointsActivity.class));
+            }
+        });
         pts.addView(ptsFoot, Ui.matchWrap());
         Ui.margin(ptsFoot, 0, Ui.dp(act, 10), 0, 0, act);
         body.addView(pts, Ui.matchWrap());
@@ -122,6 +131,13 @@ public class SubjectSettingsPage extends LinearLayout {
             @Override
             public void onClick(View v) {
                 act.startActivity(new android.content.Intent(act, RecordsActivity.class));
+            }
+        }), Ui.matchWrap());
+        tools.addView(thinLine(), Ui.matchWrap());
+        tools.addView(toolRow("积分记录", "获得与消费明细", new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                act.startActivity(new android.content.Intent(act, PointsActivity.class));
             }
         }), Ui.matchWrap());
         tools.addView(thinLine(), Ui.matchWrap());
